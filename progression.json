@@ -1,0 +1,25 @@
+
+{
+  "studentName": "Fatima Zahra",
+  "studentLevel": "1ère Bac Sciences Mathématiques",
+  "timestamp": 1731234567890,
+  "results": [
+    {
+      "chapter": "Les Nombres Complexes",
+      "quiz": {
+        "isSubmitted": true,
+        "score": 33.33,
+        "answers": {
+          "q_complexe_1": 0,
+          "q_complexe_2": 3,
+          "q_complexe_3": 1
+        }
+      },
+      "exercisesFeedback": {
+        "exo_complex_ops": "Moyen",
+        "exo_complex_forms": "Difficile"
+      },
+      "durationSeconds": 945
+    }
+  ]
+}

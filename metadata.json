@@ -1,0 +1,5 @@
+{
+  "name": "Espace Enseignant Pro",
+  "description": "A modern and minimalist pedagogical platform for teachers to manage activities, track student progress, and analyze class performance. Rebuilt with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
